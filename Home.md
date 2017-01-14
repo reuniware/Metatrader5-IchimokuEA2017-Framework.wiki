@@ -14,6 +14,9 @@ On remote server, index.php is IchimokuScanner.php
 Example of manual get requests
 - http://ichimoku-ea.000webhostapp.com/
 - http://ichimoku-ea.000webhostapp.com/?today=true
+- http://ichimoku-ea.000webhostapp.com/?filter=eurusd
+
+The filter request works if you uncomment the code that shows the notifications in IchimokuScanner.php
 
 Example of requests sent by IchimokuExperimental001.ex5
 - ?notification=
