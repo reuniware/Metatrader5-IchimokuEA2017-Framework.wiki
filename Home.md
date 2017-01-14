@@ -23,5 +23,5 @@ Example of requests sent by IchimokuExperimental001.ex5
 - ?upload_ssb_alert=
 - ?reset_all=true (reset notification table and ssb_alert table)
 - ?reset_notifications=true (reset notification table)
-- ?reset_ssb_alerts=true (reset ssb_alerts table)
+- ?reset_ssb_alerts=true (reset ssb_alert table)
 
