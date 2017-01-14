@@ -2,10 +2,14 @@ Welcome to the IchimokuEA2017 wiki!
 
 Architecture
 
-Local Machine (home) <--> Remote PHP Server (IchimokuScanner.php) <--> MySql Server
+Local Machine (home) <--> Remote server : index.php <--> MySql Server
+
 On local machine
 - Metatrader 5
 - IchimokuExperimental001.ex5
+
+On remote server, index.php is IchimokuScanner.php
+- IchimokuScanner.php has been renamed to index.php
 
 Example of manual get requests
 http://ichimoku-ea.000webhostapp.com/
