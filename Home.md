@@ -14,11 +14,8 @@ On remote server, index.php is IchimokuScanner.php
 Example of manual get requests
 - https://ichimoku-ea.000webhostapp.com/
 - https://ichimoku-ea.000webhostapp.com/?today=true
-- https://ichimoku-ea.000webhostapp.com/?filter=eurusd (that works when the code to show the notifications message is uncommented)
 - https://ichimoku-ea.000webhostapp.com/?view_logs (shows logged IPs when the function is activated in the #define section)
 - https://ichimoku-ea.000webhostapp.com/?show_only_results (show detected trend results but not the detailed tables)
-
-The filter request works if you uncomment the code that shows the notifications in IchimokuScanner.php
 
 Example of requests sent by IchimokuExperimental001.ex5
 - ?notification=
