@@ -17,6 +17,8 @@ Example of manual get requests
 - https://ichimoku-ea.000webhostapp.com/?view_logs (shows logged IPs when the function is activated in the #define section)
 - https://ichimoku-ea.000webhostapp.com/?show_only_results (show detected trend results but not the detailed tables)
 - https://ichimoku-ea.000webhostapp.com/?filter=aud (filters result for any financial instruments that contains aud here)
+- https://ichimoku-ea.000webhostapp.com/?filter=eur (filters result for any financial instruments that contains eur here)
+- https://ichimoku-ea.000webhostapp.com/?filter=eurusd (filters result for eurusd only here)
 
 Example of requests sent by IchimokuExperimental001.ex5
 - ?notification=
