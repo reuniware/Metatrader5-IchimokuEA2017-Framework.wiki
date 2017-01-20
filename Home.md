@@ -15,6 +15,7 @@ Example of manual get requests
 - https://ichimoku-ea.000webhostapp.com/
 - https://ichimoku-ea.000webhostapp.com/?today=true
 - https://ichimoku-ea.000webhostapp.com/?view_logs (shows logged IPs when the function is activated in the #define section)
+- https://ichimoku-ea.000webhostapp.com/?view_rates (shows realtime financial markets bid and ask rates)
 - https://ichimoku-ea.000webhostapp.com/?show_only_results (show detected trend results but not the detailed tables)
 - https://ichimoku-ea.000webhostapp.com/?filter=aud (filters result for any financial instruments that contains aud here)
 - https://ichimoku-ea.000webhostapp.com/?filter=eur (filters result for any financial instruments that contains eur here)
