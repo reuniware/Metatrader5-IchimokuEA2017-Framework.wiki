@@ -1,1 +1,1 @@
-[Blog Trader et Gagner](http://traderetgagner.blogspot.com)
+[Blog Ichimoku Expert](http://ichimoku-expert.blogspot.com)
