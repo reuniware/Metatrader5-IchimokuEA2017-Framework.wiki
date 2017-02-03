@@ -2,6 +2,8 @@ This new version works with candlesticks.
 
 The file is IchimokuScannerV2.PHP.
 
+A deployment example (fully working in realtime as much as I can do it) is available at : http://ichimoku-ea.000webhostapp.com/ichimoku-ea-v2/
+
 This creates a new table that receives alerts from the remote expert advisor running in Metatrader 5.
 
 This creates also a table that receives ticks from the remote expert advisor running in Metatrader 5.
