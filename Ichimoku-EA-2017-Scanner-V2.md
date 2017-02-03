@@ -10,7 +10,7 @@ This creates also a table that receives ticks from the remote expert advisor run
 
 The new EA that works with this version of the PHP Server is : IchimokuExperimental002-2JCS.mq5
 
-The source code for this EA is available here on Github in this project, but I commented the Ichimoku calculations because I am still working on these with various tests.
+The source code for this EA is available here on Github in this project, but I removed the Ichimoku calculations because I am still working on these with various tests.
 
 This new EA contains the new MQL5 C Code that sends ticks to the remode IchimokuScannerV2.PHP.
 
