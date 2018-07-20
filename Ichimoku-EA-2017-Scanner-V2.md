@@ -6,6 +6,11 @@ https://ichimoku-expert.blogspot.com
 
 https://tradingbot.wixsite.com/robots-de-trading
 
+Example of scanners : 
+
+Ichimoku Scanner MT5 (IchimokuScannerMT5.ex5 that is trading oriented)
+
+Ichimoku Scanner MT5 V2 (IchimokuScannerMT5_V2.ex5 that is Ichimoku Kinko Hyo student oriented)
 
 ***
 
