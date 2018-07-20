@@ -1,3 +1,9 @@
+This project is discontinued. New versions of the scanner are available at the following websites :+1: 
+
+https://finance.forumactif.com
+https://ichimoku-expert.blogspot.com
+https://tradingbot.wixsite.com/robots-de-trading
+
 This new version works with candlesticks.
 
 The file is IchimokuScannerV2.PHP.
