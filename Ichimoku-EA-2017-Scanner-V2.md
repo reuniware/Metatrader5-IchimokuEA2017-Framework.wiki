@@ -1,4 +1,4 @@
-This project is discontinued. New versions of the scanner are available at the following websites :+1: 
+This project is discontinued. New versions of the scanner are available at the following websites : 
 
 https://finance.forumactif.com
 
